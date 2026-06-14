@@ -1,0 +1,6 @@
+{
+  "name": "SaaS Workflow Platform",
+  "description": "An enterprise-grade SaaS Workflow Optimization Platform that allows teams to build workflows, manage tasks, review approvals, and monitor organizational output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
